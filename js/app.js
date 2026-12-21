@@ -214,3 +214,41 @@ renderCats();render();renderCart();updateBadges();
   apply(document.documentElement.dataset.theme==="dark"?"dark":"light");
   btn.onclick=()=>apply(document.documentElement.dataset.theme==="dark"?"light":"dark");
 })();
+
+/* v3 premium micro-interactions */
+(function(){
+  const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+  const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* nav shadow on scroll */
+  const nav=document.querySelector(".nav-wrap");
+  const onScroll=()=>nav.classList.toggle("scrolled",scrollY>24);
+  addEventListener("scroll",onScroll,{passive:true});onScroll();
+  /* hero mouse parallax */
+  const hero=document.querySelector(".hero"),visual=document.querySelector(".hero-visual");
+  if(fine&&!reduced&&hero&&visual){
+    hero.addEventListener("mousemove",e=>{
+      const r=hero.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      visual.style.transform=`translate(${x*14}px,${y*10}px)`;
+      visual.querySelectorAll(".float-chip").forEach((c,i)=>{
+        c.style.translate=`${x*(10+i*7)}px ${y*(8+i*5)}px`;
+      });
+    });
+    hero.addEventListener("mouseleave",()=>{
+      visual.style.transform="";
+      visual.querySelectorAll(".float-chip").forEach(c=>c.style.translate="");
+    });
+    visual.style.transition="transform .35s cubic-bezier(.22,.9,.28,1)";
+  }
+  /* count-up hero stats */
+  document.querySelectorAll(".hero-stats strong").forEach(el=>{
+    const m=el.textContent.match(/^([\d.]+)(.*)$/);if(!m||reduced)return;
+    const target=parseFloat(m[1]),suffix=m[2],dec=m[1].includes(".")?1:0,t0=performance.now();
+    const tick=t=>{const p=Math.min((t-t0)/1300,1),e=1-Math.pow(1-p,3);
+      el.textContent=(target*e).toFixed(dec)+suffix;
+      if(p<1)requestAnimationFrame(tick)};
+    requestAnimationFrame(tick);
+  });
+  /* reveal stagger */
+  document.querySelectorAll(".feature,.cat-card").forEach((el,i)=>el.style.setProperty("--rd",(i%6)*0.07+"s"));
+})();
