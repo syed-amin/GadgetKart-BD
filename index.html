@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GadgetKart BD — Discover Latest Gadgets</title>
+<meta name="description" content="GadgetKart BD — premium 3D gadget shopping experience in Bangladesh. Created by Syed Amin Hussain.">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<header class="nav-wrap">
+  <nav class="nav container">
+    <a class="logo" href="#home"><span class="logo-icon">◆</span>Gadget<span>Kart</span> <em>BD</em></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#deals">Deals</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist">♡<span class="badge" id="wishBadge">0</span></button>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">🛒<span class="badge" id="cartBadge">0</span></button>
+      <button class="icon-btn burger" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+  <div class="search-bar container" id="searchBar">
+    <input type="search" id="searchInput" placeholder="Search headphones, smart watch, drone…">
+  </div>
+</header>
+
+<main>
+<section class="hero container" id="home">
+  <div class="hero-text">
+    <span class="hero-tag">✦ New Collection 2026</span>
+    <h1>Discover Latest <span>Gadgets</span></h1>
+    <p>Experience the future of shopping with immersive 3D visuals, premium gadgets and unbeatable prices — delivered anywhere in Bangladesh.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#shop">Shop Now →</a>
+      <a class="btn btn-ghost" href="#categories">Explore</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>24+</strong><small>Premium Gadgets</small></div>
+      <div><strong>50K+</strong><small>Happy Customers</small></div>
+      <div><strong>4.9★</strong><small>Average Rating</small></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-glow"></div>
+    <div class="podium"></div>
+    <svg class="hero-headphone" viewBox="0 0 320 300" role="img" aria-label="3D wireless headphones">
+      <defs>
+        <linearGradient id="hpBody" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/>
+        </linearGradient>
+        <linearGradient id="hpCup" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#6d28d9"/>
+        </linearGradient>
+        <radialGradient id="hpGlow" cx=".5" cy=".45" r=".55">
+          <stop offset="0" stop-color="#e9d5ff" stop-opacity=".9"/><stop offset="1" stop-color="#e9d5ff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="160" cy="145" rx="150" ry="140" fill="url(#hpGlow)"/>
+      <path d="M55 205 V150 a105 105 0 0 1 210 0 v55" fill="none" stroke="url(#hpBody)" stroke-width="30" stroke-linecap="round"/>
+      <path d="M55 205 V150 a105 105 0 0 1 210 0 v55" fill="none" stroke="#e9d5ff" stroke-width="7" stroke-linecap="round" opacity=".55" transform="translate(-6,-7)"/>
+      <rect x="22" y="185" width="66" height="96" rx="32" fill="url(#hpCup)"/>
+      <rect x="232" y="185" width="66" height="96" rx="32" fill="url(#hpCup)"/>
+      <rect x="36" y="202" width="38" height="62" rx="19" fill="#3b0764" opacity=".85"/>
+      <rect x="246" y="202" width="38" height="62" rx="19" fill="#3b0764" opacity=".85"/>
+      <ellipse cx="42" cy="205" rx="9" ry="26" fill="#fff" opacity=".35"/>
+      <ellipse cx="252" cy="205" rx="9" ry="26" fill="#fff" opacity=".35"/>
+      <circle cx="160" cy="52" r="7" fill="#ec4899"/>
+    </svg>
+    <img class="hero-photo" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=85&auto=format&fit=crop" alt="Premium wireless headphones" onerror="this.remove()">
+    <div class="float-chip chip-a">🎧<div><strong>ANC Pro</strong><small>Noise Cancel</small></div></div>
+    <div class="float-chip chip-b">⌚<div><strong>Smart Watch</strong><small>From ৳2,499</small></div></div>
+    <div class="float-chip chip-c">🎮<div><strong>Pro Controller</strong><small>Zero Lag</small></div></div>
+    <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">✦</span>
+  </div>
+</section>
+
+<div class="marquee"><div class="marquee-track">
+<span>🎧 ANC Headphones</span><span>⌚ Smart Watch</span><span>🎮 Gaming Gear</span><span>🛸 4K Drone</span><span>📷 Cameras</span><span>🔋 Fast Charging</span><span>🚚 Free Delivery ৳3,000+</span><span>⚡ Flash Deal up to 40% OFF</span>
+<span>🎧 ANC Headphones</span><span>⌚ Smart Watch</span><span>🎮 Gaming Gear</span><span>🛸 4K Drone</span><span>📷 Cameras</span><span>🔋 Fast Charging</span><span>🚚 Free Delivery ৳3,000+</span><span>⚡ Flash Deal up to 40% OFF</span>
+</div></div>
+<section class="features container">
+  <div class="feature"><span>🚚</span><div><strong>Free Delivery</strong><small>On orders over ৳3,000</small></div></div>
+  <div class="feature"><span>🔒</span><div><strong>Secure Payment</strong><small>COD &amp; bKash accepted</small></div></div>
+  <div class="feature"><span>↩️</span><div><strong>Easy Returns</strong><small>7-day easy return</small></div></div>
+  <div class="feature"><span>🎧</span><div><strong>24/7 Support</strong><small>Always here to help</small></div></div>
+</section>
+
+<section class="section container" id="categories">
+  <div class="section-head"><div><span class="eyebrow">Browse</span><h2>Shop by <span>Category</span></h2></div></div>
+  <div class="cat-row" id="catRow"></div>
+</section>
+
+<section class="section container" id="shop">
+  <div class="section-head">
+    <div><span class="eyebrow">Hot Right Now</span><h2>Trending <span>Products</span></h2></div>
+    <select id="sortSelect" aria-label="Sort products">
+      <option value="featured">Sort: Featured</option>
+      <option value="price-low">Price: Low to High</option>
+      <option value="price-high">Price: High to Low</option>
+      <option value="rating">Top Rated</option>
+      <option value="discount">Biggest Discount</option>
+    </select>
+  </div>
+  <div class="filter-row" id="filterRow"></div>
+  <div class="grid" id="productGrid"></div>
+  <p class="empty" id="emptyMsg" hidden>No gadgets found. Try another search or category.</p>
+</section>
+
+<section class="deal container" id="deals">
+  <div>
+    <span class="eyebrow light">Limited Time</span>
+    <h2>Flash Deal — up to 40% OFF</h2>
+    <p>Grab trending gadgets at the lowest prices in Bangladesh. Free delivery on orders over ৳3,000.</p>
+    <a class="btn btn-white" href="#shop">Grab the Deal →</a>
+  </div>
+  <div class="deal-art">⚡🎧⌚</div>
+</section>
+
+<section class="creator container">
+  <img src="img/creator.svg" alt="Syed Amin Hussain">
+  <div>
+    <span class="eyebrow">Creator</span>
+    <h2>Created by <span>Syed Amin Hussain</span></h2>
+    <p>Inventory Executive | Digital Marketing Specialist. This 3D gadget shop was designed and built by Syed Amin Hussain.</p>
+    <a class="btn btn-primary" href="https://syed-amin.github.io/" target="_blank" rel="noopener">Visit My Portfolio →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><a class="logo" href="#home"><span class="logo-icon">◆</span>Gadget<span>Kart</span> <em>BD</em></a>
+      <p>Premium gadgets, honest prices, fast delivery across Bangladesh.</p></div>
+    <div><h4>Shop</h4><a href="#shop">Trending</a><a href="#categories">Categories</a><a href="#deals">Deals</a></div>
+    <div><h4>Help</h4><a href="#deals">Delivery</a><a href="#deals">Returns</a><a href="#deals">Support 24/7</a></div>
+    <div><h4>Creator</h4><a href="https://syed-amin.github.io/" target="_blank" rel="noopener">Syed Amin Hussain</a><a href="mailto:sahsipon@gmail.com">sahsipon@gmail.com</a></div>
+  </div>
+  <div class="container footer-bottom">© 2026 GadgetKart BD · <strong>Created by Syed Amin Hussain</strong></div>
+</footer>
+
+<div class="creator-badge" title="Created by Syed Amin Hussain">
+  <img src="img/creator.svg" alt=""><span>Created by<br><strong>Syed Amin Hussain</strong></span>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your Cart <span id="cartCount"></span></h3><button class="icon-btn" data-close>✕</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot">
+    <div class="row"><span>Subtotal</span><strong id="subTotal">৳0</strong></div>
+    <div class="row"><span>Delivery</span><strong id="deliveryFee">৳0</strong></div>
+    <div class="row total"><span>Total</span><strong id="grandTotal">৳0</strong></div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout →</button>
+  </div>
+</aside>
+
+<div class="modal" id="quickModal">
+  <div class="modal-card">
+    <button class="icon-btn modal-x" data-close>✕</button>
+    <div id="quickContent"></div>
+  </div>
+</div>
+
+<div class="modal" id="checkoutModal">
+  <div class="modal-card">
+    <button class="icon-btn modal-x" data-close>✕</button>
+    <h3>Checkout</h3>
+    <form id="checkoutForm">
+      <label>Your name<input required id="coName" placeholder="Full name"></label>
+      <label>Phone (BD)<input required id="coPhone" placeholder="01XXXXXXXXX" pattern="01[3-9][0-9]{8}"></label>
+      <label>Delivery address<textarea required id="coAddress" rows="2" placeholder="House, road, area, city"></textarea></label>
+      <fieldset><legend>Payment method</legend>
+        <label class="radio"><input type="radio" name="pay" value="Cash on Delivery" checked> Cash on Delivery</label>
+        <label class="radio"><input type="radio" name="pay" value="bKash"> bKash (10% off)</label>
+      </fieldset>
+      <div class="row total"><span>Payable</span><strong id="coTotal">৳0</strong></div>
+      <button class="btn btn-primary btn-block" type="submit">Place Order ✓</button>
+    </form>
+    <div id="orderSuccess" hidden></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>
