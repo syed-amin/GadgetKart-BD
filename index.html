@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GadgetKart BD — Discover Latest Gadgets</title>
 <meta name="description" content="GadgetKart BD — premium 3D gadget shopping experience in Bangladesh. Created by Syed Amin Hussain.">
-<link rel="stylesheet" href="css/style.css?v=1">
+<script>try{if(localStorage.getItem('gadgetkart-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 <header class="nav-wrap">
@@ -18,6 +19,7 @@
       <li><a href="#deals">Deals</a></li>
     </ul>
     <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Dark / Light mode">☾</button>
       <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
       <button class="icon-btn" id="wishBtn" aria-label="Wishlist">♡<span class="badge" id="wishBadge">0</span></button>
       <button class="icon-btn" id="cartBtn" aria-label="Cart">🛒<span class="badge" id="cartBadge">0</span></button>
@@ -187,6 +189,6 @@
 </div>
 
 <div class="toast" id="toast"></div>
-<script src="js/app.js?v=1"></script>
+<script src="js/app.js?v=2"></script>
 </body>
 </html>

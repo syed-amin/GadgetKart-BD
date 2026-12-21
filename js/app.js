@@ -200,3 +200,17 @@ $("#checkoutForm").onsubmit=e=>{
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".feature,.cat-card,.deal,.creator,.section-head").forEach(el=>{el.classList.add("reveal");io.observe(el)});
 renderCats();render();renderCart();updateBadges();
+
+/* dark / light mode */
+(function(){
+  const btn=document.getElementById("themeToggle");
+  function apply(t){
+    if(t==="dark")document.documentElement.dataset.theme="dark";
+    else delete document.documentElement.dataset.theme;
+    btn.textContent=t==="dark"?"☀":"☾";
+    btn.setAttribute("aria-label",t==="dark"?"Switch to light mode":"Switch to dark mode");
+    try{localStorage.setItem("gadgetkart-theme",t)}catch(e){}
+  }
+  apply(document.documentElement.dataset.theme==="dark"?"dark":"light");
+  btn.onclick=()=>apply(document.documentElement.dataset.theme==="dark"?"light":"dark");
+})();
